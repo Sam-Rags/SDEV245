@@ -1,0 +1,7 @@
+This short python file explores a simple hashing & encryption scheme. The user is prompted to enter either a file path or type a string, whereupon the program will hash the file or string using the SHA256 algorithm & then encrypt it using AES encryption. It then decrypts the file or string & hashes the output of the decode & compares the hash of the original file or string with what it just decoded. 
+This works to preserve confidentiality by encrypting the contents of the file, ensuring no one without the key can read the document (naturally, in a real scenario the key would be saved somewhere other than directly in the file system it's working in, but this is just an example).
+The program preserves integrity by comparing the string/file hashes to ensure no tampering has taken place.
+The program preserves availability mainly by the default status of the Confidentiality & Integrity. In this case if you are sure the file is not read by unauthorized parties & is not altered, then it is available to use.
+
+The role of entropy and key generation in my implementation are for hashing & encryption, respectively. Entropy is the most random we can make the hashing algorithm so it can not be cracked by collision or reverse engineered by obscuring all the inputs that go into its generation. 
+Key generation works similarly, the secret key of the AES encryption is the only way to decode the contents of the file or string and without it there is no decoding the works.

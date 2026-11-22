@@ -48,8 +48,8 @@ while True:
         decrypted = cipher.decrypt(encrypted)
         print("Decoded string: " + decrypted.decode('utf-8'))
         decodedStringHash = userHash.update(decrypted)
-        print("Decoded string hash: " + decodedStringHash)
-        # print("Do they match? " + decrypted.decode('utf-8') == userInput)
+        print("Do they match? ")
+        print(decrypted.decode('utf-8') == userInput)
 
     else:
         print("Invalid entry.")
