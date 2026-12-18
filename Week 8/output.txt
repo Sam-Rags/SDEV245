@@ -1,0 +1,5 @@
+Key AIzaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA found: \bAIza[0-9A-Za-z_-]{35}\b from Google on line 1 in file c:secrets.txt.
+Key pul-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa found: \bpul-[0-9a-f]{40}\b from Pulimi on line 3 in file c:secrets.txt.
+Key vcp_AAAAAAAAAAAAAAAAAAAAAAAA found: \bvcp_[A-Za-z0-9]{24}\b from Vercel on line 5 in file c:secrets.txt.
+Key dckr_pat_AAAAAAAAAAAAAAAAAAAA found: \bdckr_pat_[A-Za-z0-9_-]{20,64}\b from Docker on line 7 in file c:secrets.txt.
+Key ghp_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA found: \bghp_[0-9A-Za-z]{36}\b from GitHub on line 9 in file c:secrets.txt.
