@@ -14,12 +14,6 @@
 # GitHub personal access token
 # \bghp_[0-9A-Za-z]{36}\b
 
-# Accept a directory path or file as input - DONE
-# Use regex to detect common secret patterns - DONE
-# Output a report of findings (filename, line number, matched string) - DONE
-# Include logging and a clear CLI interface (argparse)
-# README with explanation of detection logic and usage
-
 import argparse
 from pathlib import Path
 import re
